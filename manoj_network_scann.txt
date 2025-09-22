@@ -1,0 +1,32 @@
+# Nmap 7.95 scan initiated Mon Sep 22 21:34:38 2025 as: /usr/lib/nmap/nmap -sS -oN manoj_network_scann.txt 10.170.223.0/24
+Nmap scan report for 10.170.223.174
+Host is up (0.030s latency).
+Not shown: 997 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+3306/tcp open  mysql
+MAC Address: A8:59:5F:68:F2:F4 (Intel Corporate)
+
+Nmap scan report for 10.170.223.229
+Host is up (0.00049s latency).
+Not shown: 997 filtered tcp ports (no-response)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+445/tcp  open  microsoft-ds
+6881/tcp open  bittorrent-tracker
+MAC Address: 2C:6D:C1:D8:32:81 (Intel Corporate)
+
+Nmap scan report for 10.170.223.251
+Host is up (0.0049s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+53/tcp open  domain
+MAC Address: CA:84:A8:6A:73:45 (Unknown)
+
+Nmap scan report for 10.170.223.232
+Host is up (0.0000020s latency).
+All 1000 scanned ports on 10.170.223.232 are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+# Nmap done at Mon Sep 22 21:34:51 2025 -- 256 IP addresses (4 hosts up) scanned in 13.67 seconds
